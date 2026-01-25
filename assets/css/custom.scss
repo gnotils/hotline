@@ -1,0 +1,125 @@
+---
+# Just the Docs의 기본 스타일을 가져오기 위한 Front Matter (필수)
+---
+
+@import "just-the-docs";
+
+/* --- 드림코어/초현실 스타일 시작 --- */
+
+/* 폰트 설정 (웹 폰트 사용 또는 시스템 폰트) */
+body {
+  font-family: 'Times New Roman', serif; /* 클래식한 느낌 */
+  // font-family: 'VT323', monospace; /* 픽셀 아트/레트로 느낌을 원한다면 Google Fonts에서 가져오기 */
+}
+
+/* 전체 배경: 몽환적인 이미지, 노이즈, 색상 필터 */
+body {
+  background-image: url('https://user-images.githubusercontent.com/109062331/280789782-b7a42167-2856-4277-94d0-c322b724497e.png'); /* 텅 빈 복도 (Liminal Space) 이미지 예시 */
+  background-size: cover;
+  background-attachment: fixed; /* 스크롤해도 배경 고정 */
+  background-position: center center;
+  filter: grayscale(10%) brightness(90%) contrast(110%) sepia(5%); /* 색바랜, 약간 불안한 느낌 */
+  /* 노이즈 텍스처 오버레이 (별도 이미지 필요) */
+  &:before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://replicate.delivery/pbxt/J6TzJzG3T6f3ZkX6V5f5JzG3T6f3ZkX6V5f5/noise.png'); /* 미세한 노이즈 텍스처 */
+    opacity: 0.1; /* 투명도를 조절하여 은은하게 */
+    pointer-events: none; /* 클릭 이벤트 방지 */
+    z-index: -1;
+  }
+}
+
+/* 헤더 (상단 바) 스타일 */
+.site-header {
+  background-color: rgba(0, 0, 0, 0.6) !important; /* 약간 투명한 검정색 */
+  backdrop-filter: blur(8px); /* 뒤가 비치는 유리 효과 */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: none; /* 그림자 제거 */
+}
+
+/* 사이드바 스타일 */
+.side-bar {
+  background-color: rgba(20, 20, 20, 0.7) !important; /* 어두운 투명도 */
+  backdrop-filter: blur(10px);
+  border-right: 1px double #555; /* 이중선 테두리 */
+  box-shadow: 2px 0 15px rgba(0, 0, 0, 0.3);
+}
+
+/* 콘텐츠 영역 스타일 */
+.main-content {
+  background-color: rgba(30, 30, 30, 0.8) !important; /* 어두운 투명한 배경 */
+  border-radius: 8px; /* 살짝 둥근 모서리 */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  color: #e0e0e0; /* 밝은 텍스트 색상 */
+}
+
+/* 링크와 버튼 색상 (강조색) */
+a, .btn {
+  color: #ff69b4; /* 핫핑크 (강조색) */
+  &:hover {
+    color: #ffd700; /* 골드 (호버 시 색상) */
+    text-shadow: 0 0 5px rgba(255, 255, 0, 0.5); /* 빛나는 효과 */
+  }
+}
+
+/* 제목 폰트와 스타일 */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Times New Roman', serif;
+  color: #f0f0f0;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* 제목에 그림자 */
+}
+
+/* 글리치 효과 (제목, 중요한 텍스트 등) */
+.glitch-text {
+  position: relative;
+  display: inline-block;
+  color: #ff69b4; /* 핫핑크 글리치 */
+  text-shadow: 0.05em 0 0.1em rgba(255, 0, 0, 0.75), -0.05em 0 0.1em rgba(0, 255, 255, 0.75);
+  animation: text-glitch 5s infinite;
+}
+
+@keyframes text-glitch {
+  0%, 100% {
+    text-shadow: 0.05em 0 0.1em rgba(255, 0, 0, 0.75), -0.05em 0 0.1em rgba(0, 255, 255, 0.75);
+    transform: translate(0px, 0px);
+  }
+  20% {
+    text-shadow: -0.05em -0.025em 0.1em rgba(255, 0, 0, 0.75), 0.025em 0.05em 0.1em rgba(0, 255, 255, 0.75);
+    transform: translate(-5px, 5px);
+  }
+  40% {
+    text-shadow: 0.025em 0.05em 0.1em rgba(255, 0, 0, 0.75), -0.05em -0.025em 0.1em rgba(0, 255, 255, 0.75);
+    transform: translate(-5px, -5px);
+  }
+  60% {
+    text-shadow: -0.025em 0.05em 0.1em rgba(255, 0, 0, 0.75), 0.05em 0.025em 0.1em rgba(0, 255, 255, 0.75);
+    transform: translate(5px, 5px);
+  }
+  80% {
+    text-shadow: 0.05em -0.025em 0.1em rgba(255, 0, 0, 0.75), -0.025em -0.05em 0.1em rgba(0, 255, 255, 0.75);
+    transform: translate(5px, -5px);
+  }
+}
+
+/* 스크롤바 디자인 (웹킷 브라우저만 적용) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.3);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 105, 180, 0.7); /* 핫핑크 스크롤바 */
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ffd700; /* 골드 호버 */
+}
+
+/* --- 드림코어/초현실 스타일 끝 --- */
