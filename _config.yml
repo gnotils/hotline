@@ -3,7 +3,7 @@ title: "The Liminal Archive" # 몽환적인 느낌의 제목
 description: "A digital space between states of being." # 초현실적인 설명
 
 # Just the Docs theme settings (기존 설정 유지)
-theme: just-the-docs
+# theme: just-the-docs
 remote_theme: just-the-docs/just-the-docs
 
 # Color scheme (드림코어에 맞는 색상 스키마를 직접 정의하거나 기존 것을 활용)
@@ -24,10 +24,12 @@ logo: "/assets/image/ben-neale-zpxKdH_xNSI-unsplash.jpg"
 footer_content: "[Copyright © 2024 The Liminal Archive](https://github.com/)"
 
 # 기타 설정 (기존 설정 유지)
+aux_links:
+  Template Repository: https://github.com/just-the-docs/just-the-docs-template
 
-
-
-
+# 사이트에서 내가 만든 커스텀 CSS를 읽어오게 합니다.
+scss:
+  theme_cache: false # 개발 중에는 캐시를 꺼두는 것이 좋습니다.
 
 
 
@@ -43,8 +45,8 @@ footer_content: "[Copyright © 2024 The Liminal Archive](https://github.com/)"
 
 # url: https://gnotils.github.io/hotline
 
-aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+# aux_links:
+#   Template Repository: https://github.com/just-the-docs/just-the-docs-template
 
 
 
