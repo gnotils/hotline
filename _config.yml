@@ -11,7 +11,7 @@ remote_theme: just-the-docs/just-the-docs
 color_scheme: dark # 어두운 톤을 선호한다면 'dark'를 사용
 
 # 로고 설정 (assets/images 폴더에 dreamcore_logo.png 파일을 업로드하세요)
-logo: "/assets/images/dreamcore_logo.png"
+logo: "/assets/image/ben-neale-zpxKdH_xNSI-unsplash.jpg"
 
 # Navigation settings
  nav_sort: "title" # 제목 순서대로 정렬 (선택 사항)
