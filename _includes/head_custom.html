@@ -1,0 +1,39 @@
+<style>
+/* 1. 배경 설정 (중요: 절대경로 사용) */
+body {
+  background-image: url('https://gnotils.github.io/hotline/assets/image/allison-saeng-MhDCqvzVdb0-unsplash.jpg') !important;
+  background-size: cover !important;
+  background-attachment: fixed !important;
+  filter: grayscale(20%) brightness(80%) sepia(10%) !important;
+}
+
+/* 2. 사이드바 투명하게 */
+.side-bar {
+  background-color: rgba(20, 20, 20, 0.7) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+/* 3. 본문 영역 드림코어 스타일 */
+.main-content-wrap {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.main-content {
+  color: #e0e0e0 !important;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.2) !important;
+}
+
+/* 4. 링크 색상 (핫핑크) */
+a { color: #ff69b4 !important; }
+
+/* 5. 노이즈 효과 추가 */
+body::before {
+  content: "" !important;
+  position: fixed !important;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background-image: url('https://replicate.delivery/pbxt/J6TzJzG3T6f3ZkX6V5f5JzG3T6f3ZkX6V5f5/noise.png') !important;
+  opacity: 0.1 !important;
+  z-index: 9999;
+  pointer-events: none;
+}
+</style>
