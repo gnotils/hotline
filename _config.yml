@@ -3,7 +3,7 @@ title: "The Liminal Archive" # 몽환적인 느낌의 제목
 description: "A digital space between states of being." # 초현실적인 설명
 
 # Just the Docs theme settings (기존 설정 유지)
-# theme: just-the-docs
+ theme: just-the-docs
 remote_theme: just-the-docs/just-the-docs
 
 # Color scheme (드림코어에 맞는 색상 스키마를 직접 정의하거나 기존 것을 활용)
